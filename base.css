@@ -1,0 +1,54 @@
+/* Shared by every page: tokens, header, buttons, language switcher, footer.
+   Page-specific rules live in style.css (landing) and quiz/quiz.css (assessment). */
+:root{
+  --bg:#F4F5F1;--ink:#14201F;--sub:#3E4B49;--mute:#4A5755;--card:#FFFFFF;--line:#DDE1DB;
+  --accent:#0E6B64;--accent-ink:#FFFFFF;--tint:#DCEBE8;
+  --warn:#8A4B00;--warn-bg:#FBF0DC;--bad:#A12B2B;--bad-bg:#F8E3E1;
+  /* spacing scale */
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:72px;
+  --gutter:clamp(20px,5vw,32px);   /* page side padding */
+  --pad:clamp(20px,4vw,32px);      /* inside a large card */
+  /* radii */
+  --r-s:8px;--r:12px;--r-l:16px;
+  /* type */
+  --fs-xs:13px;--fs-s:14px;--fs-b:16px;--fs-m:18px;--fs-l:20px;--fs-xl:22px;
+  --fs-h1:clamp(30px,5.5vw,44px);  /* page headings */
+  --fs-h2:clamp(22px,4vw,26px);    /* section headings */
+  --font-head:'Space Grotesk',system-ui,sans-serif;
+  --w:960px;                       /* content width; the assessment narrows it */
+}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--ink:#EDF1EF;--sub:#C4CFCC;--mute:#A9B7B3;--card:#182322;--line:#2C3B39;--accent:#4FB8AE;--accent-ink:#07211E;--tint:#1B3331;--warn:#F0B35A;--warn-bg:#35280F;--bad:#F29A94;--bad-bg:#3A1C1A}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+main{flex:1}
+h1,h2,h3{font-family:var(--font-head);letter-spacing:-0.01em;margin:0}
+a{color:var(--accent)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.wrap{width:100%;max-width:var(--w);margin-inline:auto;padding-inline:var(--gutter)}
+.small{font-size:var(--fs-s);color:var(--mute)}
+.kicker{margin:0 0 var(--s2);font-size:var(--fs-s);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+
+/* header */
+.nav{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);justify-content:space-between;align-items:center;padding-block:var(--s3) 0}
+.logo{font-family:var(--font-head);font-weight:700;font-size:var(--fs-xl);letter-spacing:-0.01em;color:var(--ink);text-decoration:none}
+.logo:hover{color:var(--ink)}
+.anon{flex-basis:100%;font-size:var(--fs-xs);color:var(--mute)}
+.lang{display:inline-flex;gap:2px;font-size:var(--fs-s)}
+.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;color:var(--mute);text-decoration:none;border-radius:var(--r-s)}
+.lang a:hover{color:var(--accent)}
+.lang a[aria-current]{color:var(--accent);font-weight:600;background:var(--tint)}
+
+/* buttons: one size everywhere */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;border:0;border-radius:var(--r);background:var(--accent);color:var(--accent-ink);font-size:var(--fs-m);font-weight:600;text-decoration:none}
+.btn:hover{color:var(--accent-ink);filter:brightness(.92)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{color:var(--ink)}
+
+/* footer */
+.foot{position:relative;padding-block:var(--s3) var(--s5);font-size:var(--fs-xs);color:var(--mute)}
+.foot::before{content:'';position:absolute;top:0;left:var(--gutter);right:var(--gutter);border-top:1px solid var(--line)}

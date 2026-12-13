@@ -1,0 +1,56 @@
+/* Assessment page. Shared rules are in base.css. */
+.narrow{--w:760px}
+.page{padding-block:var(--s3) var(--s6)}
+.page h1{margin-top:var(--s2)}
+
+#intro h1{font-size:var(--fs-h1);line-height:1.1;margin-top:0}
+#intro .lead{margin:var(--s2) 0 0;max-width:600px;font-size:var(--fs-m);color:var(--sub)}
+.facts{display:flex;flex-wrap:wrap;gap:var(--s1);margin:var(--s3) 0 0;padding:0;list-style:none}
+.facts li{padding:var(--s1) var(--s2);background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:var(--fs-s)}
+.actions{margin-top:var(--s4)}
+.fine{max-width:600px;margin:var(--s3) 0 0}
+
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.prog>div{height:100%;width:0;background:var(--accent);transition:width .25s}
+.meta{display:flex;justify-content:space-between;gap:var(--s2);margin:var(--s2) 0 0;font-size:var(--fs-s);color:var(--mute)}
+#ask h2{margin-top:var(--s3);font-size:clamp(24px,4.5vw,32px);line-height:1.2}
+#ask h2:focus{outline:none}
+#ask .help{margin:var(--s1) 0 0;font-size:var(--fs-b);color:var(--sub)}
+.opts{display:flex;flex-direction:column;gap:var(--s2);margin-top:var(--s3)}
+.opt{display:flex;gap:var(--s2);align-items:center;min-height:56px;padding:var(--s2) 20px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r);font-size:var(--fs-m)}
+.opt:hover{border-color:var(--accent)}
+.opt .k{flex:0 0 28px;height:28px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:14px;font-size:var(--fs-xs);font-weight:600;color:var(--mute)}
+.back{margin-top:var(--s3);padding:10px 0;background:none;border:0;color:var(--mute);font-size:var(--fs-b);text-decoration:underline}
+
+#result h1{font-size:var(--fs-h1);line-height:1.1}
+.big{margin-top:var(--s3);padding:var(--pad);background:var(--card);border:1px solid var(--line);border-radius:var(--r-l)}
+.big .lab{font-size:var(--fs-xs);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.big .num{margin-top:var(--s1);font-family:var(--font-head);font-weight:700;font-size:clamp(34px,7vw,52px);line-height:1.05}
+.big .num small{font-size:.45em;font-weight:500;color:var(--sub)}
+.big p{margin:var(--s2) 0 0;font-size:var(--fs-b);color:var(--sub)}
+#eurbtn{margin-top:var(--s2)}
+#reur{margin-top:var(--s2);font-size:clamp(26px,5vw,36px)}
+.val{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-top:var(--s2);padding-top:var(--s2);border-top:1px solid var(--line)}
+.val label{font-size:var(--fs-b);color:var(--sub)}
+.val input{width:96px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-s);font-size:var(--fs-b)}
+
+/* the one ask */
+.ask{margin-top:var(--s4);padding:var(--pad);background:var(--card);border:2px solid var(--accent);border-radius:var(--r-l)}
+.ask h2{margin:0 0 var(--s1);font-size:var(--fs-h2);line-height:1.2}
+.ask .askline{margin:0;font-weight:600;color:var(--accent)}
+.ask .hint{margin:var(--s1) 0 0}
+.ask .row{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-top:var(--s3)}
+.ask .note{margin:var(--s2) 0 0}
+.copybox{width:100%;min-height:150px;margin-top:var(--s2);padding:12px var(--s2);background:var(--card);border:1px solid var(--line);border-radius:var(--r-s);font-size:var(--fs-b)}
+
+.areas-h{margin-top:var(--s5);font-size:var(--fs-h2)}
+.areas{display:flex;flex-direction:column;gap:var(--s2);margin-top:var(--s2)}
+.area{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);justify-content:space-between;align-items:baseline;padding:var(--s2) 20px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--line);border-radius:var(--r)}
+.area .n{font-family:var(--font-head);font-weight:600;font-size:var(--fs-l)}
+.area .w{flex:1 1 100%;margin:0;font-size:var(--fs-b);color:var(--sub)}
+.chip{padding:4px 12px;border:1px solid currentColor;border-radius:999px;font-size:var(--fs-xs);font-weight:600}
+.r0{border-left-color:var(--accent)}.r0 .chip{color:var(--accent)}
+.r1{border-left-color:var(--warn)}.r1 .chip{color:var(--warn);background:var(--warn-bg)}
+.r2{border-left-color:var(--bad)}.r2 .chip{color:var(--bad);background:var(--bad-bg)}
+.again{margin-top:var(--s4)}
+@media(max-width:480px){.ask .row .btn{width:100%}}

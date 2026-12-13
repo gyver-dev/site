@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gyver.dev - How many hours could AI take off your team?</title>
+<meta name="description" content="A 3-minute anonymous assessment for teams of 1 to 20. You get a rough number of hours a year and a rating of six areas. English, Deutsch, Español.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gyver.dev">
+<meta property="og:title" content="gyver.dev - How many hours could AI take off your team?">
+<meta property="og:description" content="A 3-minute anonymous assessment for teams of 1 to 20. You get a rough number of hours a year and a rating of six areas. English, Deutsch, Español.">
+<meta property="og:url" content="https://gyver.dev/">
+<meta property="og:locale" content="en">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav wrap">
+<a class="logo" href="/">gyver.dev</a>
+<nav class="navlinks"><span class="lang" role="group" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/de/" lang="de" hreflang="de">DE</a><a href="/es/" lang="es" hreflang="es">ES</a></span></nav>
+</header>
+
+<main>
+<section class="hero wrap">
+<div class="hero-main">
+<div class="kicker">An AI assessment for teams of 1 to 20</div>
+<script type="application/json" id="lines">["Every Monday, somebody rebuilds the same report.","Three AI tools, and nobody knows what they cost.","Everyone on your team uses AI differently. Nobody knows what works.","Your best prompt lives in one person's head.","Someone copies the same data from one tool to another, every day.","You pay for AI tools nobody opened last month.","Nobody knows what client data may go into AI.","A new colleague would need a week to learn how you use AI.","Your team tried AI once, then went back to doing it by hand.","Five people, five chat assistants, five different answers."]</script>
+<h1 id="h1">Every Monday, somebody rebuilds the same report.</h1>
+<script>
+// One of the ten lines per visit. Add #3 to the link to show line 3 (Frank can pick a line per person).
+(function(){var L=JSON.parse(document.getElementById('lines').textContent),h=document.getElementById('h1');
+function pick(){var m=location.hash.match(/^#(\d+)$/);
+h.textContent=L[m?Math.max(1,Math.min(+m[1],L.length))-1:Math.floor(Math.random()*L.length)]}
+pick();addEventListener('hashchange',pick)})();
+</script>
+<p class="lead">You know AI could help. Three minutes show how many hours that costs you, and what is in the way. Anonymous.</p>
+<div class="cta-row"><a class="btn" href="/assessment/">Get my number</a><span class="then">Then I align your team and build the workflows.</span></div>
+</div>
+</section>
+<section class="about wrap">
+<div class="about-card">
+<img class="portrait" src="/portrait.jpg" alt="Frank Mueller" width="160" height="160">
+<div class="about-text">
+<p class="role">Frank Mueller. AI generalist and solutions engineer. 20+ years in technology.</p>
+<p>Give me duct tape, a spreadsheet and your team's worst Monday. I fix it with what is on the table, and AI.</p>
+<p><a class="read" href="https://setcooki.substack.com/p/the-macgyver-problem-and-why-nobody" rel="noopener">The idea behind it: read the article &rarr;</a></p>
+<p class="links"><a href="https://set.cooki.me" rel="noopener">Website</a> <a href="https://www.linkedin.com/in/setcookie" rel="noopener">LinkedIn</a> <a href="https://github.com/setcooki" rel="noopener">GitHub</a></p>
+</div>
+</div>
+
+</section>
+</main>
+
+<footer class="foot wrap">gyver.dev - English, Deutsch, Español.</footer>
+
+</body>
+</html>

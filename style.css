@@ -1,0 +1,26 @@
+/* gyver.dev landing page: the hero and the "who I am" card. Shared rules are in base.css. */
+.hero{padding-block:clamp(var(--s5),9vw,var(--s6)) var(--s5)}
+.hero-main{max-width:var(--measure,820px)}
+h1{margin:0;font-weight:700;font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-0.025em}
+.lead{margin:var(--s3) 0 0;max-width:560px;font-size:clamp(var(--fs-m),2.4vw,var(--fs-xl));line-height:1.45;color:var(--sub)}
+.cta-row{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s3);align-items:center;margin-top:var(--s4)}
+.hero .btn{padding:14px 32px}
+.then{font-size:var(--fs-m);color:var(--sub)}
+
+.about{padding-bottom:var(--s6)}
+.about-card{display:flex;align-items:center;gap:var(--s4);max-width:var(--measure,820px);padding:var(--pad);background:var(--card);border:1px solid var(--line);border-radius:var(--r-l)}
+.portrait{flex:none;width:132px;height:132px;object-fit:cover;border-radius:50%;border:3px solid var(--tint)}
+.about-text p{margin:0 0 var(--s2);font-size:var(--fs-l);line-height:1.45}
+.about-text .role{margin:0 0 var(--s1);font-family:var(--font-head);font-size:var(--fs-b);font-weight:600;letter-spacing:.02em;color:var(--accent)}
+.about-text .read{font-size:var(--fs-m);font-weight:600}
+.about-text .links{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.links a{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--s2);border:1px solid var(--accent);border-radius:999px;font-size:var(--fs-s);font-weight:600;text-decoration:none}
+.links a:hover{background:var(--accent);color:var(--accent-ink)}
+@media(max-width:600px){.about-card{flex-direction:column;align-items:flex-start}.portrait{width:96px;height:96px}}
+
+/* testimonials: shown only when src/testimonials.json has entries */
+.qh{margin:var(--s5) 0 var(--s2);font-size:var(--fs-m)}
+.quote{margin:var(--s3) 0 0;max-width:var(--measure,820px)}
+.quote blockquote{margin:0 0 6px;font-size:var(--fs-l)}
+.quote figcaption{font-size:var(--fs-s);color:var(--mute)}

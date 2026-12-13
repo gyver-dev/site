@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluación: ¿cuántas horas podría quitarle la IA a vuestro equipo? - gyver.dev</title>
+<meta name="description" content="Una evaluación anónima de 11 preguntas para propietarios y responsables de equipos pequeños de 1 a 20 personas. Recibís una estimación aproximada del trabajo repetitivo que la IA podría asumir y una valoración de seis áreas.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gyver.dev">
+<meta property="og:title" content="Evaluación: ¿cuántas horas podría quitarle la IA a vuestro equipo? - gyver.dev">
+<meta property="og:description" content="Una evaluación anónima de 11 preguntas para propietarios y responsables de equipos pequeños de 1 a 20 personas. Recibís una estimación aproximada del trabajo repetitivo que la IA podría asumir y una valoración de seis áreas.">
+<meta property="og:url" content="https://gyver.dev/es/assessment/">
+<meta property="og:locale" content="es">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/quiz/quiz.css">
+</head>
+<body class="narrow">
+
+<header class="nav wrap">
+<a class="logo" href="/es/">gyver.dev</a><span class="lang" role="group" aria-label="Idioma"><a href="/assessment/" lang="en" hreflang="en">EN</a><a href="/de/assessment/" lang="de" hreflang="de">DE</a><a href="/es/assessment/" lang="es" hreflang="es" aria-current="true">ES</a></span><div class="anon">Anónimo - nada sale de esta página</div>
+</header>
+
+<main class="page wrap">
+
+<section id="intro">
+<div class="kicker">Evaluación</div>
+<h1>¿Cuántas horas al año podría quitarle la IA a vuestro equipo?</h1>
+<p class="lead">Once preguntas, tres minutos. Recibís una estimación aproximada de horas y una valoración de seis áreas.</p>
+<ul class="facts">
+<li>Para equipos de 1 a 20 personas</li>
+<li>Sin correo, sin registro</li>
+<li>Sin cookies, sin rastreo</li>
+<li>Las respuestas se quedan en vuestro navegador</li>
+</ul>
+<div class="actions"><button class="btn" id="start" type="button">Empezar la evaluación</button></div>
+<p class="small fine">Es una primera lectura, no un diagnóstico. Las cifras salen de vuestras propias respuestas y de una suposición declarada, así que tomadlas como punto de partida para contrastar.</p>
+</section>
+
+<section id="ask" hidden>
+<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div id="barfill"></div></div>
+<div class="meta"><span id="qcount"></span><span id="qarea"></span></div>
+<h2 id="qtext" tabindex="-1"></h2>
+<p class="help" id="qhelp"></p>
+<div class="opts" id="opts"></div>
+<button class="back" id="back" type="button">Atrás</button>
+</section>
+
+<section id="result" hidden>
+<div class="small" id="rtag">Vuestro resultado</div>
+<h1 id="rhead"></h1>
+
+<div class="big">
+<div class="lab">Trabajo repetitivo que la IA podría asumir, al año</div>
+<div class="num" id="rhours"></div>
+<p id="rbase"></p>
+<p><strong>Cómo se calcula:</strong> el tamaño de vuestro equipo, por vuestra estimación de horas repetitivas por persona y semana, por 46 semanas laborables, por un 20 a 40 por ciento. El 20 a 40 por ciento es una suposición mía, no una medición. Lo que escribáis en vuestro correo me dirá cuánto se acerca.</p>
+<button class="btn ghost" id="eurbtn" type="button">Mostrar cuánto podría valer en euros</button>
+<div id="eurbox" hidden>
+<div class="val">
+<label for="vph">Una hora del tiempo de vuestro equipo vale más o menos (EUR)</label>
+<input id="vph" type="number" min="0" max="1000" value="40" inputmode="numeric">
+</div>
+<div class="num" id="reur"></div>
+<p>Una cifra aproximada a partir de vuestro valor por hora, no una promesa.</p>
+</div>
+</div>
+
+<div class="ask">
+<h2>Contadme el problema. Os envío una propuesta.</h2>
+<p class="askline">Gratis. Sin llamada. Normalmente en medio día laborable. Si necesito más, os pregunto.</p>
+<p class="small hint">Vuestro resultado ya está incluido. En el correo, describid el problema con vuestras palabras, de cualquier longitud y en cualquier idioma. Por favor, no incluyáis contraseñas, datos bancarios ni datos personales de clientes.</p>
+<div class="row">
+<a class="btn" id="askmail" href="mailto:set@cooki.me">Escribidme</a>
+<button class="btn ghost" id="copy" type="button">Copiar mi resultado</button>
+</div>
+<p class="small note">¿No tenéis programa de correo? Escribid a <a href="mailto:set@cooki.me">set@cooki.me</a></p>
+<p class="small note">Desde esta página no se envía nada. El botón abre vuestro programa de correo con vuestro resultado. Vosotros escribís el problema y decidís si lo enviáis. Hasta entonces, no sé nada de vosotros.</p>
+<textarea class="copybox" id="copybox" readonly hidden aria-label="Vuestro resultado como texto plano"></textarea>
+</div>
+
+<h2 class="areas-h">Vuestras seis áreas</h2>
+<div class="areas" id="areas"></div>
+
+<div class="again"><button class="btn ghost" id="again" type="button">Empezar de nuevo</button></div>
+</section>
+
+</main>
+
+<footer class="foot wrap">gyver.dev - Evaluación de IA para equipos pequeños. Las estimaciones son aproximadas y se basan solo en vuestras respuestas.</footer>
+
+<script type="application/json" id="i18n">{"locale":"es-ES","title":"Evaluación: ¿cuántas horas podría quitarle la IA a vuestro equipo? - gyver.dev","description":"Una evaluación anónima de 11 preguntas para propietarios y responsables de equipos pequeños de 1 a 20 personas. Recibís una estimación aproximada del trabajo repetitivo que la IA podría asumir y una valoración de seis áreas.","anon":"Anónimo - nada sale de esta página","kick":"Evaluación","h1":"¿Cuántas horas al año podría quitarle la IA a vuestro equipo?","lead":"Once preguntas, tres minutos. Recibís una estimación aproximada de horas y una valoración de seis áreas.","f1":"Para equipos de 1 a 20 personas","f2":"Sin correo, sin registro","f3":"Sin cookies, sin rastreo","f4":"Las respuestas se quedan en vuestro navegador","start":"Empezar la evaluación","small":"Es una primera lectura, no un diagnóstico. Las cifras salen de vuestras propias respuestas y de una suposición declarada, así que tomadlas como punto de partida para contrastar.","back":"Atrás","qcount":"Pregunta {n} de {total}","rtag":"Vuestro resultado","lab":"Trabajo repetitivo que la IA podría asumir, al año","hoursRange":"{lo} a {hi}","hoursUnit":" horas al año","rbase":"Según vuestra respuesta: unas {n} horas a la semana de trabajo repetitivo en todo el equipo.","rbaseBig":" Nota: la evaluación está pensada para equipos de hasta 20 personas.","calc":"\u003cstrong>Cómo se calcula:\u003c/strong> el tamaño de vuestro equipo, por vuestra estimación de horas repetitivas por persona y semana, por 46 semanas laborables, por un 20 a 40 por ciento. El 20 a 40 por ciento es una suposición mía, no una medición. Lo que escribáis en vuestro correo me dirá cuánto se acerca.","eurbtn":"Mostrar cuánto podría valer en euros","eurlabel":"Una hora del tiempo de vuestro equipo vale más o menos (EUR)","eurline":"Unos {a} a {b} EUR al año","eurempty":"Introducid un valor por hora para ver la cifra en euros","eurnote":"Una cifra aproximada a partir de vuestro valor por hora, no una promesa.","areasH2":"Vuestras seis áreas","head":{"urgent":{"one":"{n} área es urgente","other":"{n} áreas son urgentes"},"needs":{"one":"{n} necesita trabajo","other":"{n} necesitan trabajo"},"ready":{"one":"{n} está lista","other":"{n} están listas"},"nothingUrgent":"Nada es urgente.","needsAlone":{"one":"{n} área necesita trabajo","other":"{n} áreas necesitan trabajo"},"allReady":"Las seis áreas parecen listas según vuestras propias respuestas."},"lab3":["Lista","Necesita trabajo","Urgente"],"sitHint":"Vuestro resultado ya está incluido. En el correo, describid el problema con vuestras palabras, de cualquier longitud y en cualquier idioma. Por favor, no incluyáis contraseñas, datos bancarios ni datos personales de clientes.","copyBtn":"Copiar mi resultado","copied":"Copiado","copyNote":"Desde esta página no se envía nada. El botón abre vuestro programa de correo con vuestro resultado. Vosotros escribís el problema y decidís si lo enviáis. Hasta entonces, no sé nada de vosotros.","copyAria":"Vuestro resultado como texto plano","again":"Empezar de nuevo","footer":"gyver.dev - Evaluación de IA para equipos pequeños. Las estimaciones son aproximadas y se basan solo en vuestras respuestas.","summary":{"title":"Evaluación de IA - mi resultado","size":"Tamaño del equipo: {v}","hours":"Trabajo repetitivo por persona y semana: {v}","year":"Horas al año que la IA podría asumir (aprox.): {lo} a {hi}","lane":"Empezar por: {v}","situation":"Mi problema, con mis palabras:","pain":"Lo que más quiero quitarme de encima: {v}"},"q":[{"area":"Vuestro equipo","t":"¿Cuántas personas sois en el equipo, vosotros incluidos?","h":"","o":["Solo yo","2 a 5","6 a 10","11 a 20","Más de 20"]},{"area":"Trabajo repetitivo","t":"¿Cuántas horas por persona y semana se van en trabajo repetitivo?","h":"Copiar datos entre herramientas, informes de estado, responder siempre a las mismas preguntas, organizar agendas. Una estimación aproximada basta.","o":["Menos de 2 horas","2 a 5 horas","5 a 10 horas","Más de 10 horas"]},{"area":"Herramientas y costes","t":"¿Sabéis cuánto cuesta al mes cada herramienta de pago?","h":"","o":["Sí, de todas","Más o menos","No"]},{"area":"Herramientas de IA","t":"¿Cuántas herramientas o asistentes de IA distintos usa vuestro equipo?","h":"Contad asistentes de chat, copilotos, agentes, todo lo que lleve IA.","o":["Una o dos, elegidas en común","De tres a cinco","Más de cinco, o nadie las ha contado"]},{"area":"Forma de trabajar compartida","t":"¿Cómo usa hoy la IA vuestro equipo?","h":"","o":["Una forma común de trabajar que todos conocen","Algunos la usan, cada uno a su manera","Casi nadie la usa"]},{"area":"Forma de trabajar compartida","t":"¿Podría una persona nueva trabajar con vuestra configuración de IA sin preguntar a nadie?","h":"","o":["Sí, está escrito o se entiende solo","Solo después de que alguien se lo enseñe","No, el conocimiento está en pocas cabezas"]},{"area":"Responsable y plan","t":"¿Hay alguien en vuestro equipo responsable del tema de la IA, con un plan para los próximos 12 meses?","h":"","o":["Sí, una persona y un plan","Una persona o un plan, no ambos","Ninguno de los dos"]},{"area":"Trabajo repetitivo","t":"¿Hay un informe o tarea semanal que alguien rehace a mano cada vez?","h":"","o":["No, nuestras rutinas son sencillas o ya están automatizadas","Una o dos","Varias"]},{"area":"Trabajo repetitivo","t":"Cuando un trabajo pasa por varias herramientas, ¿cómo se mueven los datos?","h":"Por ejemplo, del correo a una hoja de cálculo y de ahí a un informe.","o":["Automáticamente","Depende del trabajo","Alguien los copia a mano"]},{"area":"Reglas y datos","t":"¿Está claro para todos qué datos de la empresa o de clientes pueden meterse en herramientas de IA?","h":"","o":["Sí, está por escrito","Cada uno decide por sí mismo","Nunca se ha hablado de ello"]},{"area":"Vuestro problema","t":"¿Qué os gustaría más que la IA os quitara de encima?","h":"Elegid lo que más tiempo os cuesta.","o":["Informes y estados periódicos","Correo y respuestas","Preguntas de clientes","Presupuestos y documentos","Investigación y resúmenes","Conectar nuestras herramientas","Otra cosa"]}],"areas":[{"n":"Herramientas y costes","w":["Sabéis cuánto cuesta cada herramienta.","Sabéis más o menos lo que pagáis. Una lista de costes es el primer paso.","No sabéis cuánto cuestan vuestras herramientas. Empezad por aquí."]},{"n":"Herramientas de IA","w":["Una o dos herramientas de IA, elegidas en común.","Varias herramientas de IA. Algunas probablemente se solapan.","Muchas herramientas de IA, o nadie las ha contado. Consolidad antes de añadir más."]},{"n":"Forma de trabajar compartida","w":["El equipo comparte una forma de trabajar con la IA.","Cada uno lo hace a su manera, así que el conocimiento se queda en personas concretas.","Poco uso hoy. Decidid quién prueba qué primero."]},{"n":"Responsable y plan","w":["Hay responsable y plan.","La mitad está hecha. Nombrad a un responsable o escribid el plan.","Ni responsable ni plan. Las decisiones se tomarán por casualidad."]},{"n":"Trabajo repetitivo","w":["Vuestras rutinas semanales son sencillas o ya están automatizadas.","Uno o dos trabajos se rehacen a mano. Buenos candidatos para la IA.","Varios trabajos manuales se repiten cada semana. Probablemente aquí está el mayor ahorro."]},{"n":"Reglas y datos","w":["Está claro qué datos pueden ir a la IA.","Las reglas son flojas. Definidlas antes de que los agentes toquen vuestros datos.","Aún no hay reglas. Resolvedlo antes de usar IA con datos reales."]}],"lanes":[{"n":"Consolidar"},{"n":"Alinear"},{"n":"Optimizar"}],"askH2":"Contadme el problema. Os envío una propuesta.","askLine":"Gratis. Sin llamada. Normalmente en medio día laborable. Si necesito más, os pregunto.","askBtn":"Escribidme","askSubject":"Mi resultado de la evaluación de IA","askAlt":"¿No tenéis programa de correo? Escribid a"}</script>
+<script src="/quiz/quiz.js"></script>
+</body>
+</html>

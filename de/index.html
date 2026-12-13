@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gyver.dev - Wie viele Stunden könnte KI eurem Team abnehmen?</title>
+<meta name="description" content="Eine anonyme Einschätzung in 3 Minuten für Teams mit 1 bis 20 Personen. Ihr bekommt eine grobe Stundenzahl pro Jahr und eine Bewertung von sechs Bereichen. Deutsch, English, Español.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gyver.dev">
+<meta property="og:title" content="gyver.dev - Wie viele Stunden könnte KI eurem Team abnehmen?">
+<meta property="og:description" content="Eine anonyme Einschätzung in 3 Minuten für Teams mit 1 bis 20 Personen. Ihr bekommt eine grobe Stundenzahl pro Jahr und eine Bewertung von sechs Bereichen. Deutsch, English, Español.">
+<meta property="og:url" content="https://gyver.dev/de/">
+<meta property="og:locale" content="de">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav wrap">
+<a class="logo" href="/de/">gyver.dev</a>
+<nav class="navlinks"><span class="lang" role="group" aria-label="Sprache"><a href="/" lang="en" hreflang="en">EN</a><a href="/de/" lang="de" hreflang="de" aria-current="true">DE</a><a href="/es/" lang="es" hreflang="es">ES</a></span></nav>
+</header>
+
+<main>
+<section class="hero wrap">
+<div class="hero-main">
+<div class="kicker">Eine KI-Einschätzung für Teams von 1 bis 20</div>
+<script type="application/json" id="lines">["Jeden Montag baut jemand denselben Bericht neu.","Drei KI-Tools, und niemand weiß, was sie kosten.","Jeder in eurem Team nutzt KI anders. Niemand weiß, was funktioniert.","Euer bester Prompt steckt im Kopf einer einzigen Person.","Jemand kopiert jeden Tag dieselben Daten von einem Tool ins nächste.","Ihr zahlt für KI-Tools, die letzten Monat niemand geöffnet hat.","Niemand weiß, welche Kundendaten in KI dürfen.","Wer neu ist, braucht eine Woche, um zu lernen, wie ihr KI nutzt.","Euer Team hat KI einmal probiert und ist zur Handarbeit zurückgekehrt.","Fünf Personen, fünf Chat-Assistenten, fünf verschiedene Antworten."]</script>
+<h1 id="h1">Jeden Montag baut jemand denselben Bericht neu.</h1>
+<script>
+// One of the ten lines per visit. Add #3 to the link to show line 3 (Frank can pick a line per person).
+(function(){var L=JSON.parse(document.getElementById('lines').textContent),h=document.getElementById('h1');
+function pick(){var m=location.hash.match(/^#(\d+)$/);
+h.textContent=L[m?Math.max(1,Math.min(+m[1],L.length))-1:Math.floor(Math.random()*L.length)]}
+pick();addEventListener('hashchange',pick)})();
+</script>
+<p class="lead">Ihr wisst, dass KI helfen könnte. Drei Minuten zeigen, wie viele Stunden euch das kostet und was im Weg steht. Anonym.</p>
+<div class="cta-row"><a class="btn" href="/de/assessment/">Meine Zahl berechnen</a><span class="then">Danach bringe ich euer Team auf eine Linie und baue die Workflows.</span></div>
+</div>
+</section>
+<section class="about wrap">
+<div class="about-card">
+<img class="portrait" src="/portrait.jpg" alt="Frank Mueller" width="160" height="160">
+<div class="about-text">
+<p class="role">Frank Mueller. KI-Generalist und Solutions Engineer. Über 20 Jahre Technologie.</p>
+<p>Gebt mir Duct Tape, eine Tabelle und den schlimmsten Montag eures Teams. Ich löse es mit dem, was auf dem Tisch liegt, und mit KI.</p>
+<p><a class="read" href="https://setcooki.substack.com/p/the-macgyver-problem-and-why-nobody" rel="noopener">Der Gedanke dahinter: den Artikel lesen (Englisch) &rarr;</a></p>
+<p class="links"><a href="https://set.cooki.me" rel="noopener">Website</a> <a href="https://www.linkedin.com/in/setcookie" rel="noopener">LinkedIn</a> <a href="https://github.com/setcooki" rel="noopener">GitHub</a></p>
+</div>
+</div>
+
+</section>
+</main>
+
+<footer class="foot wrap">gyver.dev - Deutsch, English, Español.</footer>
+
+</body>
+</html>

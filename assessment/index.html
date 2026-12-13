@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assessment: how many hours could AI take off your team? - gyver.dev</title>
+<meta name="description" content="An anonymous 11-question assessment for owners and leads of small teams of 1 to 20 people. Get a rough estimate of the repeatable work AI could take over and a rating of six areas.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gyver.dev">
+<meta property="og:title" content="Assessment: how many hours could AI take off your team? - gyver.dev">
+<meta property="og:description" content="An anonymous 11-question assessment for owners and leads of small teams of 1 to 20 people. Get a rough estimate of the repeatable work AI could take over and a rating of six areas.">
+<meta property="og:url" content="https://gyver.dev/assessment/">
+<meta property="og:locale" content="en">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/quiz/quiz.css">
+</head>
+<body class="narrow">
+
+<header class="nav wrap">
+<a class="logo" href="/">gyver.dev</a><span class="lang" role="group" aria-label="Language"><a href="/assessment/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/de/assessment/" lang="de" hreflang="de">DE</a><a href="/es/assessment/" lang="es" hreflang="es">ES</a></span><div class="anon">Anonymous - nothing leaves this page</div>
+</header>
+
+<main class="page wrap">
+
+<section id="intro">
+<div class="kicker">Assessment</div>
+<h1>How many hours a year could AI take off your team?</h1>
+<p class="lead">Eleven questions, three minutes. You get a rough hours estimate and a rating of six areas.</p>
+<ul class="facts">
+<li>For teams of 1 to 20</li>
+<li>No email, no sign-up</li>
+<li>No cookies, no tracking</li>
+<li>Answers stay in your browser</li>
+</ul>
+<div class="actions"><button class="btn" id="start" type="button">Start the assessment</button></div>
+<p class="small fine">This is a first read, not a diagnosis. The numbers come from your own answers and one stated assumption, so treat them as a starting point to check.</p>
+</section>
+
+<section id="ask" hidden>
+<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div id="barfill"></div></div>
+<div class="meta"><span id="qcount"></span><span id="qarea"></span></div>
+<h2 id="qtext" tabindex="-1"></h2>
+<p class="help" id="qhelp"></p>
+<div class="opts" id="opts"></div>
+<button class="back" id="back" type="button">Back</button>
+</section>
+
+<section id="result" hidden>
+<div class="small" id="rtag">Your result</div>
+<h1 id="rhead"></h1>
+
+<div class="big">
+<div class="lab">Repeatable work AI could take over, per year</div>
+<div class="num" id="rhours"></div>
+<p id="rbase"></p>
+<p><strong>How this is calculated:</strong> your team size, times your estimate of repeatable hours per person per week, times 46 working weeks, times 20 to 40 percent. The 20 to 40 percent is my assumption, not a measurement. What you write in your email tells me how close it is.</p>
+<button class="btn ghost" id="eurbtn" type="button">Show what this could be worth in euros</button>
+<div id="eurbox" hidden>
+<div class="val">
+<label for="vph">One hour of your team's time is worth about (EUR)</label>
+<input id="vph" type="number" min="0" max="1000" value="40" inputmode="numeric">
+</div>
+<div class="num" id="reur"></div>
+<p>A rough figure from your hourly value, not a promise.</p>
+</div>
+</div>
+
+<div class="ask">
+<h2>Tell me the problem. I send you a concept.</h2>
+<p class="askline">Free. No call. Usually within half a working day. If I need more, I ask.</p>
+<p class="small hint">Your number is filled in. In the email, describe the problem in your own words, any length, any language. Please no passwords, bank details or personal data of customers.</p>
+<div class="row">
+<a class="btn" id="askmail" href="mailto:set@cooki.me">Write to me</a>
+<button class="btn ghost" id="copy" type="button">Copy my result</button>
+</div>
+<p class="small note">No email app? Write to <a href="mailto:set@cooki.me">set@cooki.me</a></p>
+<p class="small note">Nothing is sent from this page. The button opens your email app with your result filled in. You write the problem and decide whether to send. Until you do, I know nothing about you.</p>
+<textarea class="copybox" id="copybox" readonly hidden aria-label="Your result as plain text"></textarea>
+</div>
+
+<h2 class="areas-h">Your six areas</h2>
+<div class="areas" id="areas"></div>
+
+<div class="again"><button class="btn ghost" id="again" type="button">Start again</button></div>
+</section>
+
+</main>
+
+<footer class="foot wrap">gyver.dev - AI readiness assessment for small teams. Estimates are rough and based only on your answers.</footer>
+
+<script type="application/json" id="i18n">{"locale":"en-GB","title":"Assessment: how many hours could AI take off your team? - gyver.dev","description":"An anonymous 11-question assessment for owners and leads of small teams of 1 to 20 people. Get a rough estimate of the repeatable work AI could take over and a rating of six areas.","anon":"Anonymous - nothing leaves this page","kick":"Assessment","h1":"How many hours a year could AI take off your team?","lead":"Eleven questions, three minutes. You get a rough hours estimate and a rating of six areas.","f1":"For teams of 1 to 20","f2":"No email, no sign-up","f3":"No cookies, no tracking","f4":"Answers stay in your browser","start":"Start the assessment","small":"This is a first read, not a diagnosis. The numbers come from your own answers and one stated assumption, so treat them as a starting point to check.","back":"Back","qcount":"Question {n} of {total}","rtag":"Your result","lab":"Repeatable work AI could take over, per year","hoursRange":"{lo} to {hi}","hoursUnit":" hours a year","rbase":"Based on your answer: about {n} hours a week of repeatable work across the team.","rbaseBig":" Note: the assessment is built for teams of up to 20.","calc":"\u003cstrong>How this is calculated:\u003c/strong> your team size, times your estimate of repeatable hours per person per week, times 46 working weeks, times 20 to 40 percent. The 20 to 40 percent is my assumption, not a measurement. What you write in your email tells me how close it is.","eurbtn":"Show what this could be worth in euros","eurlabel":"One hour of your team's time is worth about (EUR)","eurline":"About {a} to {b} EUR a year","eurempty":"Enter an hourly value to see the euro figure","eurnote":"A rough figure from your hourly value, not a promise.","areasH2":"Your six areas","head":{"urgent":{"one":"{n} area is urgent","other":"{n} areas are urgent"},"needs":{"one":"{n} needs work","other":"{n} need work"},"ready":{"one":"{n} is ready","other":"{n} are ready"},"nothingUrgent":"Nothing is urgent.","needsAlone":{"one":"{n} area needs work","other":"{n} areas need work"},"allReady":"All six areas look ready on your own answers."},"lab3":["Ready","Needs work","Urgent"],"sitHint":"Your number is filled in. In the email, describe the problem in your own words, any length, any language. Please no passwords, bank details or personal data of customers.","copyBtn":"Copy my result","copied":"Copied","copyNote":"Nothing is sent from this page. The button opens your email app with your result filled in. You write the problem and decide whether to send. Until you do, I know nothing about you.","copyAria":"Your result as plain text","again":"Start again","footer":"gyver.dev - AI readiness assessment for small teams. Estimates are rough and based only on your answers.","summary":{"title":"AI readiness assessment - my result","size":"Team size: {v}","hours":"Repeatable work per person and week: {v}","year":"Hours a year AI could take over (rough): {lo} to {hi}","lane":"Start with: {v}","situation":"My problem, in my own words:","pain":"Most wanted off my plate: {v}"},"q":[{"area":"Your team","t":"How many people work in your team, you included?","h":"","o":["Just me","2 to 5","6 to 10","11 to 20","More than 20"]},{"area":"Repeated work","t":"How many hours per person and week go into repeatable work?","h":"Copying data between tools, status reports, answering the same questions, scheduling. A rough guess is fine.","o":["Under 2 hours","2 to 5 hours","5 to 10 hours","More than 10 hours"]},{"area":"Tools and costs","t":"Do you know what each paid tool costs per month?","h":"","o":["Yes, for every tool","Roughly","No"]},{"area":"AI setup","t":"How many different AI tools or assistants does your team use?","h":"Count chat assistants, copilots, agents, anything with AI in it.","o":["One or two, chosen together","Three to five","More than five, or nobody has counted"]},{"area":"Shared way of working","t":"How does your team use AI today?","h":"","o":["One shared way of working that everyone knows","Some use it, each in their own way","Hardly anyone uses it"]},{"area":"Shared way of working","t":"Could a new colleague work with your AI setup without asking someone?","h":"","o":["Yes, it is written down or obvious","Only after someone shows them","No, it lives in a few heads"]},{"area":"Owner and plan","t":"Does someone own the AI topic in your team, with a plan for the next 12 months?","h":"","o":["Yes, a person and a plan","A person or a plan, not both","Neither"]},{"area":"Repeated work","t":"Is there a weekly report or task that someone rebuilds by hand every time?","h":"","o":["No, our routines are simple or already automated","One or two","Several"]},{"area":"Repeated work","t":"When a job passes through several tools, how does the data move?","h":"For example from your inbox to a spreadsheet to a report.","o":["Automatically","It differs from job to job","Someone copies it by hand"]},{"area":"Rules and data","t":"Is it clear to everyone what company or customer data may go into AI tools?","h":"","o":["Yes, it is written down","People decide for themselves","It was never talked about"]},{"area":"Your problem","t":"What would you most like AI to take off your plate?","h":"Pick the one that costs you the most time.","o":["Recurring reports and status updates","Email and replies","Customer questions","Quotes and documents","Research and summaries","Connecting our tools","Something else"]}],"areas":[{"n":"Tools and costs","w":["You know what each tool costs.","You know roughly what you pay. A cost list is the first step.","You do not know what your tools cost. Start here."]},{"n":"AI setup","w":["One or two AI tools, chosen together.","Several AI tools. Some probably overlap.","Many AI tools, or nobody has counted. Consolidate before adding more."]},{"n":"Shared way of working","w":["The team shares one way of working with AI.","Everyone does it their own way, so know-how stays with individuals.","Little use today. Decide who tries what first."]},{"n":"Owner and plan","w":["Owner and plan exist.","Half is in place. Name an owner or write the plan.","No owner and no plan. Decisions will happen by accident."]},{"n":"Repeated work","w":["Your weekly routines are simple or already automated.","One or two jobs are rebuilt by hand. Good candidates for AI.","Several manual jobs repeat every week. The biggest saving is likely here."]},{"n":"Rules and data","w":["It is clear what data may go into AI.","The rules are loose. Settle them before agents touch your data.","No rules yet. Fix this before using AI on real data."]}],"lanes":[{"n":"Consolidate"},{"n":"Align"},{"n":"Optimize"}],"askH2":"Tell me the problem. I send you a concept.","askLine":"Free. No call. Usually within half a working day. If I need more, I ask.","askBtn":"Write to me","askSubject":"My AI readiness assessment result","askAlt":"No email app? Write to"}</script>
+<script src="/quiz/quiz.js"></script>
+</body>
+</html>

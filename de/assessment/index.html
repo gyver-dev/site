@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einschätzung: Wie viele Stunden könnte KI eurem Team abnehmen? - gyver.dev</title>
+<meta name="description" content="Eine anonyme Einschätzung mit 11 Fragen für alle, die ein kleines Team mit 1 bis 20 Personen führen. Ihr bekommt eine grobe Schätzung der wiederkehrenden Arbeit, die KI übernehmen könnte, und eine Bewertung von sechs Bereichen.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gyver.dev">
+<meta property="og:title" content="Einschätzung: Wie viele Stunden könnte KI eurem Team abnehmen? - gyver.dev">
+<meta property="og:description" content="Eine anonyme Einschätzung mit 11 Fragen für alle, die ein kleines Team mit 1 bis 20 Personen führen. Ihr bekommt eine grobe Schätzung der wiederkehrenden Arbeit, die KI übernehmen könnte, und eine Bewertung von sechs Bereichen.">
+<meta property="og:url" content="https://gyver.dev/de/assessment/">
+<meta property="og:locale" content="de">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/quiz/quiz.css">
+</head>
+<body class="narrow">
+
+<header class="nav wrap">
+<a class="logo" href="/de/">gyver.dev</a><span class="lang" role="group" aria-label="Sprache"><a href="/assessment/" lang="en" hreflang="en">EN</a><a href="/de/assessment/" lang="de" hreflang="de" aria-current="true">DE</a><a href="/es/assessment/" lang="es" hreflang="es">ES</a></span><div class="anon">Anonym - nichts verlässt diese Seite</div>
+</header>
+
+<main class="page wrap">
+
+<section id="intro">
+<div class="kicker">Einschätzung</div>
+<h1>Wie viele Stunden pro Jahr könnte KI eurem Team abnehmen?</h1>
+<p class="lead">Elf Fragen, drei Minuten. Ihr bekommt eine grobe Stundenschätzung und eine Bewertung von sechs Bereichen.</p>
+<ul class="facts">
+<li>Für Teams mit 1 bis 20 Personen</li>
+<li>Keine E-Mail, keine Anmeldung</li>
+<li>Keine Cookies, kein Tracking</li>
+<li>Antworten bleiben in eurem Browser</li>
+</ul>
+<div class="actions"><button class="btn" id="start" type="button">Einschätzung starten</button></div>
+<p class="small fine">Das ist eine erste Einschätzung, keine Diagnose. Die Zahlen stammen aus euren eigenen Antworten und einer genannten Annahme. Versteht sie als Ausgangspunkt zum Prüfen.</p>
+</section>
+
+<section id="ask" hidden>
+<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0" id="bar"><div id="barfill"></div></div>
+<div class="meta"><span id="qcount"></span><span id="qarea"></span></div>
+<h2 id="qtext" tabindex="-1"></h2>
+<p class="help" id="qhelp"></p>
+<div class="opts" id="opts"></div>
+<button class="back" id="back" type="button">Zurück</button>
+</section>
+
+<section id="result" hidden>
+<div class="small" id="rtag">Euer Ergebnis</div>
+<h1 id="rhead"></h1>
+
+<div class="big">
+<div class="lab">Wiederkehrende Arbeit, die KI übernehmen könnte, pro Jahr</div>
+<div class="num" id="rhours"></div>
+<p id="rbase"></p>
+<p><strong>So wird gerechnet:</strong> eure Teamgröße, mal eure Schätzung der wiederkehrenden Stunden pro Person und Woche, mal 46 Arbeitswochen, mal 20 bis 40 Prozent. Die 20 bis 40 Prozent sind meine Annahme, keine Messung. Was ihr in eurer E-Mail schreibt, zeigt mir, wie gut sie passt.</p>
+<button class="btn ghost" id="eurbtn" type="button">Zeigen, was das in Euro wert sein könnte</button>
+<div id="eurbox" hidden>
+<div class="val">
+<label for="vph">Eine Stunde Zeit eures Teams ist etwa wert (EUR)</label>
+<input id="vph" type="number" min="0" max="1000" value="40" inputmode="numeric">
+</div>
+<div class="num" id="reur"></div>
+<p>Eine grobe Zahl aus eurem Stundenwert, kein Versprechen.</p>
+</div>
+</div>
+
+<div class="ask">
+<h2>Beschreibt das Problem. Ich schicke euch ein Konzept.</h2>
+<p class="askline">Kostenlos. Ohne Telefonat. Meist innerhalb eines halben Arbeitstags. Brauche ich mehr, frage ich nach.</p>
+<p class="small hint">Euer Ergebnis ist schon eingetragen. Beschreibt das Problem in der E-Mail mit euren eigenen Worten, beliebige Länge, beliebige Sprache. Bitte keine Passwörter, Bankdaten oder personenbezogenen Daten von Kunden.</p>
+<div class="row">
+<a class="btn" id="askmail" href="mailto:set@cooki.me">Mir schreiben</a>
+<button class="btn ghost" id="copy" type="button">Mein Ergebnis kopieren</button>
+</div>
+<p class="small note">Kein E-Mail-Programm? Schreibt an <a href="mailto:set@cooki.me">set@cooki.me</a></p>
+<p class="small note">Von dieser Seite wird nichts gesendet. Der Knopf öffnet euer E-Mail-Programm mit eurem Ergebnis. Das Problem schreibt ihr selbst, und ihr entscheidet, ob ihr sendet. Bis dahin weiß ich nichts über euch.</p>
+<textarea class="copybox" id="copybox" readonly hidden aria-label="Euer Ergebnis als reiner Text"></textarea>
+</div>
+
+<h2 class="areas-h">Eure sechs Bereiche</h2>
+<div class="areas" id="areas"></div>
+
+<div class="again"><button class="btn ghost" id="again" type="button">Neu starten</button></div>
+</section>
+
+</main>
+
+<footer class="foot wrap">gyver.dev - KI-Einschätzung für kleine Teams. Die Schätzungen sind grob und beruhen nur auf euren Antworten.</footer>
+
+<script type="application/json" id="i18n">{"locale":"de-DE","title":"Einschätzung: Wie viele Stunden könnte KI eurem Team abnehmen? - gyver.dev","description":"Eine anonyme Einschätzung mit 11 Fragen für alle, die ein kleines Team mit 1 bis 20 Personen führen. Ihr bekommt eine grobe Schätzung der wiederkehrenden Arbeit, die KI übernehmen könnte, und eine Bewertung von sechs Bereichen.","anon":"Anonym - nichts verlässt diese Seite","kick":"Einschätzung","h1":"Wie viele Stunden pro Jahr könnte KI eurem Team abnehmen?","lead":"Elf Fragen, drei Minuten. Ihr bekommt eine grobe Stundenschätzung und eine Bewertung von sechs Bereichen.","f1":"Für Teams mit 1 bis 20 Personen","f2":"Keine E-Mail, keine Anmeldung","f3":"Keine Cookies, kein Tracking","f4":"Antworten bleiben in eurem Browser","start":"Einschätzung starten","small":"Das ist eine erste Einschätzung, keine Diagnose. Die Zahlen stammen aus euren eigenen Antworten und einer genannten Annahme. Versteht sie als Ausgangspunkt zum Prüfen.","back":"Zurück","qcount":"Frage {n} von {total}","rtag":"Euer Ergebnis","lab":"Wiederkehrende Arbeit, die KI übernehmen könnte, pro Jahr","hoursRange":"{lo} bis {hi}","hoursUnit":" Stunden pro Jahr","rbase":"Auf Basis eurer Antwort: etwa {n} Stunden pro Woche wiederkehrende Arbeit im Team.","rbaseBig":" Hinweis: Die Einschätzung ist für Teams bis 20 Personen gedacht.","calc":"\u003cstrong>So wird gerechnet:\u003c/strong> eure Teamgröße, mal eure Schätzung der wiederkehrenden Stunden pro Person und Woche, mal 46 Arbeitswochen, mal 20 bis 40 Prozent. Die 20 bis 40 Prozent sind meine Annahme, keine Messung. Was ihr in eurer E-Mail schreibt, zeigt mir, wie gut sie passt.","eurbtn":"Zeigen, was das in Euro wert sein könnte","eurlabel":"Eine Stunde Zeit eures Teams ist etwa wert (EUR)","eurline":"Etwa {a} bis {b} EUR pro Jahr","eurempty":"Gebt einen Stundenwert ein, um die Euro-Zahl zu sehen","eurnote":"Eine grobe Zahl aus eurem Stundenwert, kein Versprechen.","areasH2":"Eure sechs Bereiche","head":{"urgent":{"one":"{n} Bereich ist dringend","other":"{n} Bereiche sind dringend"},"needs":{"one":"{n} braucht Arbeit","other":"{n} brauchen Arbeit"},"ready":{"one":"{n} ist bereit","other":"{n} sind bereit"},"nothingUrgent":"Nichts ist dringend.","needsAlone":{"one":"{n} Bereich braucht Arbeit","other":"{n} Bereiche brauchen Arbeit"},"allReady":"Alle sechs Bereiche sehen nach euren eigenen Antworten bereit aus."},"lab3":["Bereit","Braucht Arbeit","Dringend"],"sitHint":"Euer Ergebnis ist schon eingetragen. Beschreibt das Problem in der E-Mail mit euren eigenen Worten, beliebige Länge, beliebige Sprache. Bitte keine Passwörter, Bankdaten oder personenbezogenen Daten von Kunden.","copyBtn":"Mein Ergebnis kopieren","copied":"Kopiert","copyNote":"Von dieser Seite wird nichts gesendet. Der Knopf öffnet euer E-Mail-Programm mit eurem Ergebnis. Das Problem schreibt ihr selbst, und ihr entscheidet, ob ihr sendet. Bis dahin weiß ich nichts über euch.","copyAria":"Euer Ergebnis als reiner Text","again":"Neu starten","footer":"gyver.dev - KI-Einschätzung für kleine Teams. Die Schätzungen sind grob und beruhen nur auf euren Antworten.","summary":{"title":"KI-Einschätzung - mein Ergebnis","size":"Teamgröße: {v}","hours":"Wiederkehrende Arbeit pro Person und Woche: {v}","year":"Stunden pro Jahr, die KI übernehmen könnte (grob): {lo} bis {hi}","lane":"Beginnen mit: {v}","situation":"Mein Problem, in meinen Worten:","pain":"Am liebsten abgenommen: {v}"},"q":[{"area":"Euer Team","t":"Wie viele Personen arbeiten in eurem Team, euch selbst eingeschlossen?","h":"","o":["Nur ich","2 bis 5","6 bis 10","11 bis 20","Mehr als 20"]},{"area":"Wiederkehrende Arbeit","t":"Wie viele Stunden pro Person und Woche gehen in wiederkehrende Arbeit?","h":"Daten zwischen Tools kopieren, Statusberichte, immer dieselben Fragen beantworten, Terminplanung. Eine grobe Schätzung reicht.","o":["Unter 2 Stunden","2 bis 5 Stunden","5 bis 10 Stunden","Mehr als 10 Stunden"]},{"area":"Tools und Kosten","t":"Wisst ihr, was jedes bezahlte Tool pro Monat kostet?","h":"","o":["Ja, bei jedem Tool","Ungefähr","Nein"]},{"area":"KI-Tools","t":"Wie viele verschiedene KI-Tools oder Assistenten nutzt euer Team?","h":"Zählt Chat-Assistenten, Copilots, Agenten, alles mit KI.","o":["Eins oder zwei, gemeinsam ausgewählt","Drei bis fünf","Mehr als fünf, oder niemand hat gezählt"]},{"area":"Gemeinsame Arbeitsweise","t":"Wie nutzt euer Team heute KI?","h":"","o":["Eine gemeinsame Arbeitsweise, die alle kennen","Einige nutzen sie, jeder auf seine Art","Kaum jemand nutzt sie"]},{"area":"Gemeinsame Arbeitsweise","t":"Könnte jemand Neues mit eurem KI-Setup arbeiten, ohne jemanden zu fragen?","h":"","o":["Ja, es ist aufgeschrieben oder selbsterklärend","Erst, nachdem es jemand gezeigt hat","Nein, das Wissen steckt in wenigen Köpfen"]},{"area":"Verantwortung und Plan","t":"Ist in eurem Team jemand für das KI-Thema zuständig, mit einem Plan für die nächsten 12 Monate?","h":"","o":["Ja, eine Person und ein Plan","Eine Person oder ein Plan, nicht beides","Keines von beidem"]},{"area":"Wiederkehrende Arbeit","t":"Gibt es einen wöchentlichen Bericht oder eine Aufgabe, die jemand jedes Mal von Hand neu baut?","h":"","o":["Nein, unsere Abläufe sind einfach oder schon automatisiert","Eine oder zwei","Mehrere"]},{"area":"Wiederkehrende Arbeit","t":"Wenn eine Aufgabe durch mehrere Tools läuft, wie kommen die Daten weiter?","h":"Zum Beispiel vom Posteingang in eine Tabelle und von dort in einen Bericht.","o":["Automatisch","Das ist von Aufgabe zu Aufgabe verschieden","Jemand kopiert sie von Hand"]},{"area":"Regeln und Daten","t":"Ist allen klar, welche Firmen- oder Kundendaten in KI-Tools eingegeben werden dürfen?","h":"","o":["Ja, es ist aufgeschrieben","Jeder entscheidet selbst","Darüber wurde nie gesprochen"]},{"area":"Euer Problem","t":"Was würdet ihr von KI am liebsten abnehmen lassen?","h":"Wählt, was euch am meisten Zeit kostet.","o":["Wiederkehrende Berichte und Statusmeldungen","E-Mails und Antworten","Kundenfragen","Angebote und Dokumente","Recherche und Zusammenfassungen","Unsere Tools verbinden","Etwas anderes"]}],"areas":[{"n":"Tools und Kosten","w":["Ihr wisst, was jedes Tool kostet.","Ihr wisst ungefähr, was ihr zahlt. Eine Kostenliste ist der erste Schritt.","Ihr wisst nicht, was eure Tools kosten. Fangt hier an."]},{"n":"KI-Tools","w":["Ein oder zwei KI-Tools, gemeinsam gewählt.","Mehrere KI-Tools. Einige überschneiden sich wohl.","Viele KI-Tools, oder niemand hat gezählt. Bündelt, bevor weitere dazukommen."]},{"n":"Gemeinsame Arbeitsweise","w":["Das Team teilt eine Arbeitsweise mit KI.","Jeder macht es auf seine Art, deshalb bleibt das Wissen bei Einzelnen.","Heute kaum Nutzung. Entscheidet, wer zuerst was ausprobiert."]},{"n":"Verantwortung und Plan","w":["Zuständigkeit und Plan sind vorhanden.","Die Hälfte steht. Benennt eine verantwortliche Person oder schreibt den Plan.","Weder Zuständigkeit noch Plan. Entscheidungen fallen dann zufällig."]},{"n":"Wiederkehrende Arbeit","w":["Eure wöchentlichen Abläufe sind einfach oder schon automatisiert.","Ein oder zwei Aufgaben werden von Hand neu gebaut. Gute Kandidaten für KI.","Mehrere manuelle Aufgaben wiederholen sich jede Woche. Die größte Ersparnis liegt wahrscheinlich hier."]},{"n":"Regeln und Daten","w":["Es ist klar, welche Daten in KI dürfen.","Die Regeln sind locker. Klärt sie, bevor Agenten an eure Daten gehen.","Noch keine Regeln. Klärt das, bevor ihr KI auf echte Daten loslasst."]}],"lanes":[{"n":"Bündeln"},{"n":"Abstimmen"},{"n":"Optimieren"}],"askH2":"Beschreibt das Problem. Ich schicke euch ein Konzept.","askLine":"Kostenlos. Ohne Telefonat. Meist innerhalb eines halben Arbeitstags. Brauche ich mehr, frage ich nach.","askBtn":"Mir schreiben","askSubject":"Mein Ergebnis der KI-Einschätzung","askAlt":"Kein E-Mail-Programm? Schreibt an"}</script>
+<script src="/quiz/quiz.js"></script>
+</body>
+</html>
